@@ -4,8 +4,8 @@
 Node.js · Vue 3 · Express · SQLite · SCSS · TypeScript
 
 [![Site](https://img.shields.io/badge/website-glushkov--dev.layero.app-7c3aed?style=flat-square&logo=vercel&logoColor=white)](https://glushkov-dev.layero.app)
-[![Telegram](https://img.shields.io/badge/telegram-@username-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/username)
-[![Email](https://img.shields.io/badge/email-glushkov@example.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:glushkov@example.com)
+[![Telegram](https://img.shields.io/badge/telegram-@fenrirheimr-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/fenrirheimr)
+[![Email](https://img.shields.io/badge/email-fenrirheimr@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:fenrirheimr@gmail.com)
 
 ---
 
@@ -93,18 +93,6 @@ Node.js · Vue 3 · Express · SQLite · SCSS · TypeScript
 ## $ cat ./contact
 
 - 🌐 [glushkov-dev.layero.app](https://glushkov-dev.layero.app)
-- 💬 [Telegram](https://t.me/username)
-- ✉️ [glushkov@example.com](mailto:glushkov@example.com)
+- 💬 [Telegram](https://t.me/fenrirheimr)
+- ✉️ [fenrirheimr@gmail.com](mailto:fenrirheimr@gmail.com)
 - 💼 [hh.ru / LinkedIn / другое] — если есть
-
----
-
-## $ tail -f ./changelog.log
-
-<!--
-Если хочешь автообновление — раскомментируй и настрой GitHub Actions:
-
-[![WakaTime](https://github-readme-stats.vercel.app/api/wakatime?username=username&layout=compact&theme=dark)](https://github.com/username)
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=username&show_icons=true&theme=dark)](https://github.com/username)
--->
