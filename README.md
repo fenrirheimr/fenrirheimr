@@ -95,4 +95,4 @@ Node.js · Vue 3 · Express · SQLite · SCSS · TypeScript
 - 🌐 [glushkov-dev.layero.app](https://glushkov-dev.layero.app)
 - 💬 [Telegram](https://t.me/fenrirheimr)
 - ✉️ [fenrirheimr@gmail.com](mailto:fenrirheimr@gmail.com)
-- 💼 [hh.ru / LinkedIn / другое] — если есть
+- 💼 [hh.ru] (https://kopeysk.hh.ru/resume/f3f47071ff016f67f00039ed1f434f44666d53)
