@@ -32,8 +32,8 @@ vladimir@glushkov:~$ cat /etc/profile
 | 🎓 Преподаю | 🛠 Стек | 📦 Проекты |
 |---|---|---|
 | Информационные технологии | Vue 3 · TypeScript · Pinia · SCSS | Сайт-портфолио |
-| Проектирование интерфейсов | Node.js · Express · SQLite | 11 инструментов и игр |
-| Веб-приложения (Node + Express + SQLite) | Supabase · Vite · Git · Figma · Docker | Лекции, тесты, тренажёры |
+| Проектирование интерфейсов | Node.js · Express · SQLite | 15 инструментов и игр |
+| Веб-приложения (Node + Express + SQLite + PostgreSQL) | Supabase · Vite · Git · Figma | Лекции, тесты, тренажёры |
 
 ---
 
@@ -60,7 +60,7 @@ vladimir@glushkov:~$ cat /etc/profile
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 </div>
 
@@ -74,7 +74,7 @@ vladimir@glushkov:~$ cat /etc/profile
 
 | | Проект | Описание | Стек |
 |---|---|---|---|
-| 🎯 | [**$ exam-trainer**](https://glushkov-dev.layero.app/tools/exam-trainer) | Пошаговый тренажёр для подготовки к экзамену «Конференции.РФ». 7 шагов, автоматическая проверка кода по паттернам | Vue 3, Supabase, Zod |
+| 🎯 | [**$ exam --run**](https://glushkov-dev.layero.app/exams) | Тренажёр экзамена «Конференции.РФ». 7 шагов, автоматическая проверка кода по паттернам | Vue 3, Supabase, Zod |
 | 🔍 | [**$ regex lab**](https://glushkov-dev.layero.app/tools/regex) | Живой редактор регулярных выражений с подсветкой, разбором токенов и шпаргалкой | Vue 3, TypeScript |
 | 🗺 | [**$ roadmap**](https://glushkov-dev.layero.app/tools/roadmap) | Интерактивная карта веб-разработчика: 30 узлов, 6 уровней, XP, пререквизиты | Vue 3, Pinia |
 | 📋 | [**$ plan --to-exam**](https://glushkov-dev.layero.app/tools/plan) | План подготовки к экзамену с весами, сценариями и процентом реализма | Vue 3, TypeScript |
@@ -97,7 +97,7 @@ vladimir@glushkov:~$ cat /etc/profile
 
 | | Проект | Описание | Стек |
 |---|---|---|---|
-| 🏠 | [**glushkov-dev**](https://github.com/username/glushkov-dev) | Сайт-портфолио с лекциями, тестами, инструментами и играми | Vue 3, TypeScript, Vite, Supabase, SCSS |
+| 🏠 | [**glushkov-dev**](https://glushkov-dev.layero.app) | Сайт-портфолио с лекциями, тестами, инструментами и играми | Vue 3, TypeScript, Vite, Supabase, SCSS |
 
 <details>
 <summary>📦 <b>Открыть итоги одним взглядом</b></summary>
@@ -105,7 +105,7 @@ vladimir@glushkov:~$ cat /etc/profile
 
 | Метрика | Значение |
 |---|---|
-| Опыт в разработке | 20 лет 6 месяцев |
+| Опыт в разработке | 21+ лет (с июля 2005) |
 | Студентов в колледже | 150+ |
 | Джунов под менторством | 20+ |
 | Лет в обучении | 5 |
